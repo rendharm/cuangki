@@ -12,7 +12,7 @@ Koleksi skill Antigravity yang tersimpan di `.agents/skills/` agar otomatis terb
 6. **caveman** (22 skills) — `cavecrew`, `caveman`, `caveman-commit`, `caveman-compress`, `caveman-discover`, `caveman-evidence-review`, `caveman-explore`, `caveman-help`, `caveman-learn`, `caveman-manage`, `caveman-optimize`, `caveman-review`, `caveman-setup`, `caveman-stats`, `investigate-first`, `lean-build`, `megacave`, `migration`, `safe-refactor`, `surgical-patch`, `ultracave`, `verify-and-stop`
 7. **mattpocock-skills** (40 skills) — `ask-matt`, `code-review`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `pr`, `prototype`, `research`, `retro`, `setup-matt-pocock-skills`, `tdd`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-for-agents`, dan lainnya
 8. **lemo-opuscar** (1 skill) — `lemo-opuscar`
-9. **rea-video** (1 skill) — `rea-video`
+9. **reverse-engineer-anything (`morluto/rea`)** (1 skill) — `reverse-engineer-anything`
 
 ## Cara Pakai di Antigravity (Cloud / HP / Lokal)
 
